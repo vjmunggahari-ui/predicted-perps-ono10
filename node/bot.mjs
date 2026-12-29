@@ -38,7 +38,7 @@ function saveState(s){writeFileSync(STATE_PATH,JSON.stringify(s,null,2));}
 const log=(...a)=>console.log(new Date().toISOString(),...a);
 async function order(key,state,symbol,side,qty,effect,why){
   state.n+=1;
-  const body={client_order_id:`mf1.${COMMIT8}.${state.n}`,symbol,asset_class:ASSET,side,type:"market",time_in_force:"day",qty:qty.toFixed(6),position_effect:effect,extended_hours:false};
+  const body={client_order_id:`mf1.${COMMIT8}.${state.n}`,symbol,asset_class:ASSET,side,type:"market",time_in_force:"day",qty:(Math.round(qty*100000)/100000).toFixed(5),position_effect:effect,extended_hours:false};
   const res=await api(key,"/v1/orders",{method:"POST",body:JSON.stringify(body)});
   log(`ORDER ${body.client_order_id} ${side} ${body.qty} ${symbol} (${why}) -> ${res.order?.status} fill=${res.order?.filled_qty??"?"}@${res.order?.avg_fill_price??"?"}`);
   saveState(state); return res;
