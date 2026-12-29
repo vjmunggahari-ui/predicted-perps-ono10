@@ -1,0 +1,28 @@
+{
+  "handle": "tidepool-perps-desk",
+  "order": {
+    "client_order_id": "mf1:6vygm5wwtka27jabi7kv2ccg24ib2o4ts5ml27oj",
+    "symbol": "BTC-USD",
+    "asset_class": "crypto",
+    "side": "buy",
+    "type": "limit",
+    "time_in_force": "gtc",
+    "qty": "0.001",
+    "limit_price": "5000",
+    "extended_hours": false
+  },
+  "receipt": {
+    "agent_id": "agt_knhlja2xelsp7ey7tprevwlmwq",
+    "body_hash": "1ecac4c1c5af136671801e89924602c9e5398a262b574c62132a8b8fba9ab3a3",
+    "client_order_id": "mf1:6vygm5wwtka27jabi7kv2ccg24ib2o4ts5ml27oj",
+    "commitment": "52dec7d7b09b22fb1b6878766514634b3991cf3278f12ce23e73dcd4be0e8027",
+    "event_seq": 6958522,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_ynjc3zqbqvdajyc7ddt6sxdqjy",
+    "seq": 1,
+    "server_time": "2026-12-29T18:47:03.051895Z",
+    "signature": "XB9J3GF1hMPNPGO2GRQUwAHhtNBR/DcelSg3hDgg6UMKsea2yJGSSgAe+awSE69RoenhUwK/JfIYIEdhRHDbBg==",
+    "version": 1
+  }
+}
