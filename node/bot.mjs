@@ -43,13 +43,13 @@ export const UNIVERSE = [
   { symbol: "ETH-PERP.HYPERLIQUID", slug: "eth", dec: 4 },
   { symbol: "SOL-PERP.HYPERLIQUID", slug: "sol", dec: 2 },
   { symbol: "HYPE-PERP.HYPERLIQUID", slug: "hype", dec: 2 },
-  { symbol: "ZEC-PERP.HYPERLIQUID", slug: "zec", dec: 3 },
-  { symbol: "XRP-PERP.HYPERLIQUID", slug: "xrp", dec: 1 },
+  { symbol: "ZEC-PERP.HYPERLIQUID", slug: "zec", dec: 2 },
+  { symbol: "XRP-PERP.HYPERLIQUID", slug: "xrp", dec: 0 },
   { symbol: "DOGE-PERP.HYPERLIQUID", slug: "doge", dec: 0 },
   { symbol: "ADA-PERP.HYPERLIQUID", slug: "ada", dec: 0 },
   { symbol: "NEAR-PERP.HYPERLIQUID", slug: "near", dec: 1 },
   { symbol: "SUI-PERP.HYPERLIQUID", slug: "sui", dec: 1 },
-  { symbol: "UNI-PERP.HYPERLIQUID", slug: "uni", dec: 2 },
+  { symbol: "UNI-PERP.HYPERLIQUID", slug: "uni", dec: 1 },
 ];
 export const CFG = {
   leaderW: 2.2, secondW: 1.0, maxGross: 3.4,
